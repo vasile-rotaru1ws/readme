@@ -1,9 +1,3 @@
-## Dummy Project
+## READMEs on different topics
 
-* Just
-* To
-* Complete
-* The
-* Setup
-
-  That's it folks
+- [Linux Setup](./Linux-Setup.md)
